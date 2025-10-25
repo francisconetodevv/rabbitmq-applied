@@ -1,0 +1,75 @@
+# .gitignore para projetos .NET / Visual Studio
+
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.assets.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Publish output
+publish/
+
+# Backup files
+*.bak
+*~
+
+# Temporary files
+*.tmp
+
+# JetBrains Rider
+/.idea/
+
+# DotNet user files
+*.userprefs
+
+# Rider caches
+.idea/
+
+# Visual Studio Code workspace
+*.code-workspace
+
+# dotnet local tools
+.tool
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# EF Core
+*.db
+
+# Secret storage (dotnet user-secrets)
+secrets.json
+
+# Docker
+docker-compose.override.yml
+
+# Windows image file cache
+Thumbs.db
+
+# End of file
